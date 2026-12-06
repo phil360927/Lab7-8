@@ -9,13 +9,28 @@ function show(text) {
   results.appendChild(li);
 }
 
-// Example of using it (you can delete this line):
-show("Warm-up page is working");
-
 // Task 1: Variables
+const name = "Phil";
+const city = "Mississauga";
+let visits = 0;
+
+visits = visits + 1;
+show(`Hello, ${name} from ${city}. Visits: ${visits}.`);
 
 
 // Task 2: Function and if (ticketLabel)
+function ticketLabel(age) {
+  if (age < 12) {
+    return "Child";
+  } else if (age < 65) {
+    return "Adult";
+  }
+  return "Senior";
+}
+
+show(ticketLabel(8));
+show(ticketLabel(30));
+show(ticketLabel(70));
 
 
 // Task 3: Array of places
