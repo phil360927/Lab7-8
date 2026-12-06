@@ -1,5 +1,8 @@
 // Lab 7 &8: Campus Cafe page (index.html). Test after each step.
-// If you use an AI tool, describe how you used it in a comment here.
+/ AI Usage Disclosure:
+// I used ChatGPT to brainstorm menu items and suggest reasonable prices,
+// identify important assignment requirements, 
+// AI was also used to help review my work against the grading rubric.
 
 // PART B: CHANGE THE PAGE
 // - Set the h1 (#pageTitle) text to a title of your choice.
