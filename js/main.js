@@ -65,11 +65,23 @@ tourList.innerHTML = items.map(cardHTML).join("");
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
 
-function priceLabel(price) {
-  if (price === 0) {
-    return "Free";
-  } else if (price < 5) {
-    return "Under $5";
+const savedIds = [];
+const savedCount = document.querySelector("#savedCount");
+
+tourList.addEventListener("click", event => {
+  const btn = event.target.closest(".save-btn");
+  if (!btn) return;
+
+  const id = Number(btn.dataset.id);
+  const isSaved = btn.classList.toggle("is-saved");
+  btn.textContent = isSaved ? "Saved" : "Save";
+  btn.setAttribute("aria-pressed", isSaved);
+
+  if (isSaved) {
+    savedIds.push(id);
+  } else {
+    savedIds.splice(savedIds.indexOf(id), 1);
   }
-  return "$" + price;
-}
+
+  savedCount.textContent = savedIds.length;
+});
