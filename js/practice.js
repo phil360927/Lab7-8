@@ -34,9 +34,38 @@ show(ticketLabel(70));
 
 
 // Task 3: Array of places
+const places = ["Taipei", "Tokyo", "Shanghai", "Toronto", "Seoul"];
+
+show(`Number of places: ${places.length}`);
+show(`Last place: ${places[4]}`);
+
+for (const place of places) {
+  show(place);
+}
 
 
 // Task 4: Array of objects
+const items = [
+  { title: "Latte", category: "Drinks", price: 4 },
+  { title: "Bubble Tea", category: "Drinks", price: 6 },
+  { title: "Cookie", category: "Snacks", price: 3 },
+  { title: "Sandwich", category: "Meals", price: 8 }
+];
+
+for (const item of items) {
+  show(`${item.title}: $${item.price}`);
+}
 
 
 // Task 5: Function with a loop (totalPrice)
+function totalPrice(items) {
+  let total = 0;
+
+  for (const item of items) {
+    total = total + item.price;
+  }
+
+  return total;
+}
+
+show(`Total price: $${totalPrice(items)}`);
